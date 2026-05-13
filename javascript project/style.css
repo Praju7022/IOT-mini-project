@@ -1,0 +1,130 @@
+header {
+    background-color: steelblue;
+    color:aliceblue;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial,sans-serif;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+nav {
+    background-color: aquamarine;
+    padding: 15px;
+    text-align: center;
+    
+}
+ nav a {
+    color : blue;
+    margin : 7px;
+    padding: auto;
+    text-decoration: none;
+    font-size: 18px; font-weight: 10px;
+
+ }
+
+ nav a:hover {
+    color: red;
+    text-decoration: underline;
+    border : 3px solid orangered;
+ }
+ body{
+    font-family: Arial, sans-serif;
+      background-color: #6d5858;
+       text-align: center
+ }
+
+ section {
+    padding :20px;
+    text-align: centre;
+
+ }
+
+ section h2 {
+    color: steelblue;
+    margin-bottom: 10px;
+;
+ }
+ .container {
+    display: flex;
+    background-color: violet;
+    
+
+;
+ }
+ .container div {
+    padding: 20px;
+    text-align: center;
+    border: 2px solid black;
+    margin: 2px;
+
+
+ }
+ footer {
+    background-color: #7a9368;
+    padding: 20px;
+    text-align: center;
+    color :azure;
+
+ }
+
+ .formbox {
+    background-color: rgb(200, 188, 188);
+    padding: 20px;
+    width :300px;
+    margin: auto;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    display: flex;
+    box-shadow: black;
+
+ }
+
+ .sub-elements {
+    display: flex;
+    gap: 15px;
+ }
+
+
+ button {
+    background-color: rgb(69, 70, 118);
+    padding: 20px;
+    border-radius: 10px;
+ }
+
+table, th, td {
+   border: 1px solid black;
+   border-collapse: collapse;
+   padding: 5px;
+
+}
+
+table {
+   width: 300px;
+   background-color: rgb(50, 67, 82);
+   border-radius: 8px;
+   margin: 30px
+}
+th {
+   background-color: hotpink;
+   color: white
+}
+
+.box{
+   background-color: whitesmoke;
+}
+
+@media (max-width: 350px) {
+   .container  {
+      flex-direction: coloumn;
+   }
+
+   .formbox{
+      width: 200px;
+   }
+
+   
+
+   
+
+}
